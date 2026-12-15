@@ -1,100 +1,104 @@
  <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=750&lines=AMULYA+SAGI;FULL+STACK+DEVELOPER;JAVA+%7C+SPRING+BOOT+%7C+REACT;BUILDING+IDEAS+INTO+APPLICATIONS" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=34&duration=3000&pause=1000&color=C77D98&center=true&vCenter=true&width=750&lines=AMULYA+SAGI;FULL+STACK+DEVELOPER;JAVA+%7C+REACT+%7C+SPRING+BOOT;DREAM+IT.+DESIGN+IT.+BUILD+IT." />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:071b1b,100:001f16&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F8DDE5,50:EAB7C5,100:C98FA5&height=4" width="100%"/>
 
-### `> Hello, World! I'm Amulya Sagi`
+### ♡ Hello, I'm Amulya Sagi ♡
 
-**Integrated M.Tech CSE Student | Full Stack Developer | Problem Solver**
+**Integrated M.Tech CSE Student | Full Stack Developer**
 
-*Turning ideas into functional, scalable web applications.*
+*Creating things with code, curiosity and creativity.*
+
+🌷 VIT-AP University · India
 
 </div>
 
 ---
 
-## `01 // ABOUT_ME`
+## ♡ 01. ABOUT ME
 
-```bash
-┌──(amulya㉿developer)-[~]
-└─$ whoami
-
-Name       : Amulya Sagi
-Education  : Integrated M.Tech in Computer Science
-University : VIT-AP University
-Role       : Full Stack Developer
-Focus      : Java, Spring Boot, React
-Interests  : Software Engineering, DSA, Web Development
-
-└─$ _
+```yaml
+name: Amulya Sagi
+education: Integrated M.Tech CSE
+university: VIT-AP University
+role: Full Stack Developer
+interests:
+  - Software Development
+  - Full Stack Engineering
+  - Problem Solving
+  - Learning New Technologies
+currently_focusing:
+  - Java
+  - Spring Boot
+  - React
+  - Data Structures and Algorithms
 ```
 
-- 🎓 Pursuing Integrated M.Tech in Computer Science at VIT-AP University.
-- 💻 Interested in building full-stack applications and backend systems.
-- ⚙️ Working with Java, Spring Boot, React and databases.
-- 🧩 Practising Data Structures and Algorithms.
-- 🚀 Focused on improving software development and problem-solving skills.
+- 🎀 Passionate about building practical web applications.
+- 💻 Interested in frontend and backend development.
+- 🌸 Exploring software engineering and problem-solving.
+- ✨ Always learning and building something new.
 
-## `02 // TECH_STACK`
+## ♡ 02. MY TECH STACK
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,js,python,php&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=java,js,python,php&theme=light"/>
 
 ### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite&theme=light"/>
 
 ### Backend Development
 
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=light"/>
 
 ### Databases
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=light"/>
 
 ### Tools & Technologies
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,maven,postman,vscode,linux&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,maven,postman,vscode,linux&theme=light"/>
 
-## `03 // FEATURED_PROJECTS`
+## ♡ 03. FEATURED PROJECTS
 
-### 01. Expense Tracker
+### 🎀 01. Expense Tracker
 
 **Full Stack Expense Management Application**
 
 - Built a full-stack expense tracking application.
-- Implemented user authentication using JWT.
+- Implemented JWT-based user authentication.
 - Developed REST APIs for expense management.
 - Integrated MongoDB Atlas for persistent data storage.
 - Used Docker for containerisation.
 
 **Tech:** React · Vite · Node.js · Express · MongoDB · JWT · Docker
 
-[![GitHub](https://img.shields.io/badge/Source_Code-Repository-00FF9C?style=flat-square&logo=github&logoColor=black)](https://github.com/Amulyarao7/expense-tracker)
+[![GitHub](https://img.shields.io/badge/Source_Code-View_Repository-EAB7C5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amulyarao7/expense-tracker)
 
-[![Live](https://img.shields.io/badge/Live_Demo-Website-00FF9C?style=flat-square&logo=vercel&logoColor=black)](https://expense-tracker-ruby-xi.vercel.app)
+[![Live](https://img.shields.io/badge/Live_Demo-Visit_Website-C98FA5?style=for-the-badge&logo=vercel&logoColor=white)](https://expense-tracker-ruby-xi.vercel.app)
 
 ---
 
-### 02. StreakGuard
+### 🌷 02. StreakGuard
 
 **Commitment & Accountability Tracking Application**
 
-- Developed a platform to help users build consistent habits and commitment streaks.
-- Implemented accountability-partner notifications when deadlines are missed.
+- Developed a platform for building consistent habits and commitment streaks.
+- Implemented accountability-partner notifications.
 - Built backend functionality for tracking streak completion.
 - Implemented missed-streak checking and deadline monitoring.
-- Integrated scheduled background tasks for automated checks.
+- Integrated scheduled background tasks.
 
 **Tech:** React · Vite · Node.js · Express · MongoDB Atlas · JWT · Nodemailer · Node-Cron
 
 ---
 
-### 03. Personal Portfolio
+### 💗 03. Personal Portfolio
 
 **Full Stack Portfolio Website**
 
@@ -104,15 +108,15 @@ Interests  : Software Engineering, DSA, Web Development
 
 **Tech:** React · JavaScript · Spring Boot · MySQL
 
-[![Frontend](https://img.shields.io/badge/Frontend-Repository-00FF9C?style=flat-square&logo=github&logoColor=black)](https://github.com/Amulyarao7/portfolio-frontend)
+[![Frontend](https://img.shields.io/badge/Frontend-Repository-EAB7C5?style=flat-square&logo=github&logoColor=white)](https://github.com/Amulyarao7/portfolio-frontend)
 
-[![Backend](https://img.shields.io/badge/Backend-Repository-00FF9C?style=flat-square&logo=github&logoColor=black)](https://github.com/Amulyarao7/portfolio-backend)
+[![Backend](https://img.shields.io/badge/Backend-Repository-C98FA5?style=flat-square&logo=github&logoColor=white)](https://github.com/Amulyarao7/portfolio-backend)
 
-[![Live](https://img.shields.io/badge/Live-Website-00FF9C?style=flat-square&logo=vercel&logoColor=black)](https://portfolio-frontend-rose-one.vercel.app)
+[![Live](https://img.shields.io/badge/Live-Website-EAB7C5?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-frontend-rose-one.vercel.app)
 
 ---
 
-### 04. E-Commerce Platform
+### 🦢 04. E-Commerce Platform
 
 **Web-based E-Commerce Application**
 
@@ -122,27 +126,29 @@ Interests  : Software Engineering, DSA, Web Development
 
 **Tech:** HTML · CSS · JavaScript · PHP · MySQL
 
-## `04 // GITHUB_STATS`
+## ♡ 04. GITHUB STATISTICS
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Amulyarao7&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=050505&title_color=00FF9C&icon_color=00FF9C&text_color=FFFFFF" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Amulyarao7&show_icons=true&hide_border=true&bg_color=FFF7F8&title_color=C77D98&icon_color=D69AB0&text_color=705765" width="49%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amulyarao7&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=050505&title_color=00FF9C&text_color=FFFFFF" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amulyarao7&layout=compact&hide_border=true&bg_color=FFF7F8&title_color=C77D98&text_color=705765" width="49%"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Amulyarao7&theme=dark&hide_border=true&background=050505&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C" width="75%"/>
+<img src="https://streak-stats.demolab.com?user=Amulyarao7&hide_border=true&background=FFF7F8&ring=C77D98&fire=E7A7BC&currStreakLabel=C77D98&sideLabels=705765&dates=B18C9E&currStreakNum=705765&sideNums=705765" width="75%"/>
 
 </div>
 
-## `05 // CONNECT_WITH_ME`
+## ♡ 05. CONNECT WITH ME
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Amulyarao7-000000?style=for-the-badge&logo=github&logoColor=00FF9C)](https://github.com/Amulyarao7)
+[![GitHub](https://img.shields.io/badge/GitHub-Amulyarao7-EAB7C5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amulyarao7)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=00FF9C)](https://portfolio-frontend-rose-one.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-C98FA5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amulya-sagi-9392a42b6/)
+
+[![Email](https://img.shields.io/badge/Email-Say_Hello-EAB7C5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amulyaasagi@gmail.com)
 
 </div>
 
@@ -150,17 +156,10 @@ Interests  : Software Engineering, DSA, Web Development
 
 <div align="center">
 
-```bash
-while(alive) {
-    eat();
-    code();
-    learn();
-    repeat();
-}
-```
+### ♡ Thanks for visiting my little corner of GitHub! ♡
 
-**"Code. Learn. Build. Repeat."**
+*Keep dreaming, keep creating, keep growing.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001f16,50:071b1b,100:050505&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8DDE5,50:EAB7C5,100:C98FA5&height=110&section=footer" width="100%"/>
 
 </div>
