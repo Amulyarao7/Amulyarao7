@@ -1,31 +1,30 @@
-&#x20;\<div align="center">
+````html
+<div align="center">
 
-\<!-- PINK SCRAPBOOK HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FCE4EC,30:F8D7E5,70:EBC0D1,100:D9A1B8&height=180&section=header&text=Amulya%20Sagi&fontSize=48&fontColor=9B536F&fontAlignY=40" width="100%"/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:FCE4EC,30\:F8D7E5,70\:EBC0D1,100\:D9A1B8&height=180&section=header&text=Amulya%20Sagi&fontSize=48&fontColor=9B536F&fontAlignY=40&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0\:FCE4EC,30\:F8D7E5,70\:EBC0D1,100\:D9A1B8\&height=180\&section=header\&text=Amulya%20Sagi\&fontSize=48\&fontColor=9B536F\&fontAlignY=40\&animation=fadeIn)" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=25&duration=3000&pause=1000&color=C06C84&center=true&vCenter=true&width=700&lines=FULL+STACK+DEVELOPER;JAVA+%7C+REACT+%7C+SPRING+BOOT;DREAM+IT.+DESIGN+IT.+BUILD+IT" />
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=25&duration=3000&pause=1000&color=C06C84&center=true&vCenter=true&width=700&lines=FULL+STACK+DEVELOPER;JAVA+%7C+REACT+%7C+SPRING+BOOT;DREAM+IT.+DESIGN+IT.+BUILD+IT](https://readme-typing-svg.demolab.com?font=Georgia\&weight=700\&size=25\&duration=3000\&pause=1000\&color=C06C84\&center=true\&vCenter=true\&width=700\&lines=FULL+STACK+DEVELOPER;JAVA+%7C+REACT+%7C+SPRING+BOOT;DREAM+IT.+DESIGN+IT.+BUILD+IT)." />
+<br/>
 
-\<br/>
+<img src="https://img.shields.io/badge/VIT--AP%20University-F4C8D7?style=for-the-badge&labelColor=FFF0F5&color=F4C8D7"/>
+<img src="https://img.shields.io/badge/Integrated%20M.Tech-C98FA5?style=for-the-badge&labelColor=FFF0F5"/>
 
-\<img src="[https://img.shields.io/badge/♡-VIT--AP%20University-F4C8D7?style=for-the-badge&labelColor=FFF0F5](https://img.shields.io/badge/♡-VIT--AP%20University-F4C8D7?style=for-the-badge\&labelColor=FFF0F5)" />
-\<img src="[https://img.shields.io/badge/♡-Integrated%20M.Tech-C98FA5?style=for-the-badge&labelColor=FFF0F5](https://img.shields.io/badge/♡-Integrated%20M.Tech-C98FA5?style=for-the-badge\&labelColor=FFF0F5)" />
-
-\<br/>\<br/>
+<br/><br/>
 
 *✿ Creating things with code, curiosity and creativity. ✿*
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-## 🎀 ABOUT MY LITTLE CORNER
+## 🎀 ABOUT ME
 
-*Welcome to my world of code and creativity!*
+*Welcome to my little world of code and creativity!*
 
-\</div>
+</div>
 
 ```yaml
 name: Amulya Sagi
@@ -44,7 +43,7 @@ currently_focusing:
   - Spring Boot
   - React
   - Data Structures and Algorithms
-```
+````
 
 - 🎓 Pursuing Integrated M.Tech in Computer Science at VIT-AP University.
 - 💻 Interested in developing full-stack applications.
@@ -52,9 +51,9 @@ currently_focusing:
 - ✨ Practising Data Structures and Algorithms.
 - 💗 Always learning, experimenting and building.
 
-\<div align="center">
+---
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0\:FCE4EC,50\:F4C8D7,100\:EBC0D1&height=3](https://capsule-render.vercel.app/api?type=rect\&color=0\:FCE4EC,50\:F4C8D7,100\:EBC0D1\&height=3)" width="90%"/>
+\<div align="center">
 
 ## 🌷 MY TECH STACK
 
@@ -86,8 +85,6 @@ currently_focusing:
 
 \<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0\:FCE4EC,50\:F4C8D7,100\:EBC0D1&height=3](https://capsule-render.vercel.app/api?type=rect\&color=0\:FCE4EC,50\:F4C8D7,100\:EBC0D1\&height=3)" width="90%"/>
-
 ## 💗 PROJECTS I'VE BUILT
 
 *Every project is a little piece of learning and creativity.*
@@ -106,13 +103,8 @@ currently_focusing:
 
 **Tech Stack:** React · Vite · Node.js · Express · MongoDB · JWT · Docker
 
-\<div align="center">
-
-
-
-
-
-\</div>
+[\<img src="https://img.shields.io/badge/GitHub-View_Project-DDA3B8?style=for-the-badge&logo=github&logoColor=white"/>](https://github.com/Amulyarao7/expense-tracker)
+[\<img src="https://img.shields.io/badge/Live-Demo-EAB7C5?style=for-the-badge&logo=vercel&logoColor=white"/>](https://expense-tracker-ruby-xi.vercel.app)
 
 ---
 
@@ -140,15 +132,9 @@ currently_focusing:
 
 **Tech Stack:** React · JavaScript · Spring Boot · MySQL
 
-\<div align="center">
-
-
-
-
-
-
-
-\</div>
+[\<img src="https://img.shields.io/badge/Frontend-GitHub-DDA3B8?style=for-the-badge&logo=github&logoColor=white"/>](https://github.com/Amulyarao7/portfolio-frontend)
+[\<img src="https://img.shields.io/badge/Backend-GitHub-C98FA5?style=for-the-badge&logo=github&logoColor=white"/>](https://github.com/Amulyarao7/portfolio-backend)
+[\<img src="https://img.shields.io/badge/Live-Demo-EAB7C5?style=for-the-badge&logo=vercel&logoColor=white"/>](https://portfolio-frontend-rose-one.vercel.app)
 
 ---
 
@@ -165,8 +151,6 @@ currently_focusing:
 ---
 
 \<div align="center">
-
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0\:FCE4EC,50\:F4C8D7,100\:EBC0D1&height=3](https://capsule-render.vercel.app/api?type=rect\&color=0\:FCE4EC,50\:F4C8D7,100\:EBC0D1\&height=3)" width="90%"/>
 
 ## 🌸 MY GITHUB DIARY
 
@@ -196,8 +180,6 @@ currently_focusing:
 
 \<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0\:FCE4EC,50\:F4C8D7,100\:EBC0D1&height=3](https://capsule-render.vercel.app/api?type=rect\&color=0\:FCE4EC,50\:F4C8D7,100\:EBC0D1\&height=3)" width="90%"/>
-
 ## 💌 LET'S CONNECT
 
 *I'd love to connect, collaborate and create something meaningful!*
@@ -206,9 +188,7 @@ currently_focusing:
 
 \<a href="[https://github.com/Amulyarao7](https://github.com/Amulyarao7)"> \<img src="[https://img.shields.io/badge/GitHub-Amulyarao7-DDA3B8?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Amulyarao7-DDA3B8?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
-\<a href="[https://www.linkedin.com/in/amulya-sagi-9392a42b6/](https://www.linkedin.com/in/amulya-sagi-9392a42b6/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s_Connect-C98FA5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-\</a>
+\<a href="[https://www.linkedin.com/in/amulya-sagi-9392a42b6/](https://www.linkedin.com/in/amulya-sagi-9392a42b6/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s_Connect-C98FA5?style=for-the-badge&logo=linkedin&logoColor=white"/> \</a>
 
 \<a href="mailto\:amulyaasagi\@gmail.com">
 \<img src="[https://img.shields.io/badge/Email-Say_Hello-EAB7C5?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Say_Hello-EAB7C5?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
@@ -223,3 +203,4 @@ currently_focusing:
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:FCE4EC,30\:F8D7E5,70\:EBC0D1,100\:D9A1B8&height=160&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:FCE4EC,30\:F8D7E5,70\:EBC0D1,100\:D9A1B8\&height=160\&section=footer)" width="100%"/>
 
 \</div>
+\`\`\`
