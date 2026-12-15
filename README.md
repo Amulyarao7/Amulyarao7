@@ -1,4 +1,4 @@
-````html
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FCE4EC,30:F8D7E5,70:EBC0D1,100:D9A1B8&height=180&section=header&text=Amulya%20Sagi&fontSize=48&fontColor=9B536F&fontAlignY=40" width="100%"/>
@@ -203,4 +203,4 @@ currently_focusing:
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:FCE4EC,30\:F8D7E5,70\:EBC0D1,100\:D9A1B8&height=160&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:FCE4EC,30\:F8D7E5,70\:EBC0D1,100\:D9A1B8\&height=160\&section=footer)" width="100%"/>
 
 \</div>
-\`\`\`
+
