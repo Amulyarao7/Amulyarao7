@@ -26,7 +26,7 @@
 
 </div>
 
-```yaml
+
 name: Amulya Sagi
 education: Integrated M.Tech in Computer Science
 university: VIT-AP University
@@ -43,7 +43,7 @@ currently_focusing:
   - Spring Boot
   - React
   - Data Structures and Algorithms
-````
+
 
 - 🎓 Pursuing Integrated M.Tech in Computer Science at VIT-AP University.
 - 💻 Interested in developing full-stack applications.
